@@ -2,6 +2,7 @@ import java.util.*;
 import java.io.*;
 
 // ===================== INTERFACE =====================
+
 interface Matchable {
     double calculateScore(List<String> required, List<String> candidate);
 }
